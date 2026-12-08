@@ -1,6 +1,6 @@
 /* Ultra Max 7 Pro Premium — change CACHE_VERSION when deploying a new client version.
    Same-origin static assets are cached; enquiries and external sites are NOT cached. */
-const CACHE_VERSION = 'ultramax7pro-emergi-doors-v2';
+const CACHE_VERSION = 'ultramax7pro-emergi-doors-v3';
 const APP_CACHE = `${CACHE_VERSION}-static`;
 const PAGE_CACHE = `${CACHE_VERSION}-pages`;
 const ASSETS = [
@@ -23,8 +23,12 @@ const ASSETS = [
   './assets/broken-spring.webp',
   './assets/spring-assembly.webp',
   './assets/track-detail.webp',
-  './assets/service-gate-motors.svg',
-  './assets/service-building-maintenance.svg'
+  './assets/service-garage-doors.webp',
+  './assets/service-industrial-roller-doors.webp',
+  './assets/service-gate-motors.webp',
+  './assets/service-garage-motors.webp',
+  './assets/service-door-repairs.webp',
+  './assets/service-building-maintenance.webp'
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(APP_CACHE).then(cache => cache.addAll(ASSETS)));
