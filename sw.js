@@ -1,12 +1,12 @@
 /* Ultra Max 7 Pro Premium — change CACHE_VERSION when deploying a new client version.
    Same-origin static assets are cached; enquiries and external sites are NOT cached. */
-const CACHE_VERSION = 'ultramax7pro-emergi-doors-v1';
+const CACHE_VERSION = 'ultramax7pro-emergi-doors-v2';
 const APP_CACHE = `${CACHE_VERSION}-static`;
 const PAGE_CACHE = `${CACHE_VERSION}-pages`;
 const ASSETS = [
   './', './index.html', './about.html', './services.html', './gallery.html',
   './faq.html', './testimonials.html', './contact.html', './offline.html',
-  './styles.css', './premium.css', './site-config.js', './script.js',
+  './styles.css', './premium.css', './homepage-visuals.css', './site-config.js', './script.js',
   './premium.js', './chatbot.js', './pwa.js', './manifest.webmanifest',
   './assets/icon-192.png', './assets/icon-512.png', './assets/icon-maskable.png',
   './assets/icon-180.png', './assets/client-logo.webp',
@@ -22,7 +22,9 @@ const ASSETS = [
   './assets/garage-motor.webp',
   './assets/broken-spring.webp',
   './assets/spring-assembly.webp',
-  './assets/track-detail.webp'
+  './assets/track-detail.webp',
+  './assets/service-gate-motors.svg',
+  './assets/service-building-maintenance.svg'
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(APP_CACHE).then(cache => cache.addAll(ASSETS)));
